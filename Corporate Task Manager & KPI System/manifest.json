@@ -1,0 +1,23 @@
+{
+  "name": "Teknos Task Manager",
+  "short_name": "Teknos",
+  "description": "Sistem Manajemen Operasional & KPI",
+  "start_url": "./dashboard.php",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/LOGO-WHITE-ROUND.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/LOGO-WHITE.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

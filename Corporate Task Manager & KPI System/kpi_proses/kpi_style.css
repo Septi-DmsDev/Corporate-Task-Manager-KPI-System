@@ -1,0 +1,165 @@
+/* kpi_proses/kpi_style.css */
+/* Perbaikan Sidebar agar tidak bocor keluar box */
+.sidebar-sticky {
+    position: sticky;
+    top: 80px; /* Menyesuaikan jarak dari navbar */
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+}
+
+/* Custom Scrollbar agar tetap cantik */
+.sidebar-sticky::-webkit-scrollbar {
+    width: 5px;
+}
+.sidebar-sticky::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+:root {
+    --bg-body: #f0f2f5;
+    --primary-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    --success-gradient: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    --card-shadow: 0 10px 20px rgba(0,0,0,0.05), 0 6px 6px rgba(0,0,0,0.05);
+    --hover-shadow: 0 15px 30px rgba(0,0,0,0.1), 0 10px 10px rgba(0,0,0,0.05);
+    --radius-lg: 15px;
+    --radius-md: 10px;
+}
+
+body {
+    background-color: var(--bg-body);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #444;
+}
+
+/* --- CARD STYLING --- */
+.kpi-card {
+    background: #fff;
+    border: none;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--hover-shadow);
+}
+
+.card-header-clean {
+    background: #fff;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 1.2rem 1.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+/* --- SCORE WIDGET (KPI Education) --- */
+.score-widget {
+    background: var(--primary-gradient);
+    color: white;
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 168, 255, 0.3);
+}
+
+.score-widget .target-text {
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+.score-widget .score-big {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+/* --- LIST GROUP (KPI Setup) --- */
+.user-list-item {
+    border: none;
+    margin-bottom: 5px;
+    border-radius: var(--radius-md) !important;
+    transition: all 0.2s;
+    font-weight: 500;
+    color: #555;
+    border-left: 4px solid transparent;
+}
+
+.user-list-item:hover {
+    background-color: #e9ecef;
+    padding-left: 1.5rem; /* Efek geser saat hover */
+}
+
+.user-list-item.active {
+    background-color: #fff;
+    color: #0d6efd;
+    border-left: 4px solid #0d6efd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* --- TABLE STYLING (KPI Daily) --- */
+.table-custom {
+    border-collapse: separate; 
+    border-spacing: 0 8px; /* Jarak antar baris */
+}
+
+.table-custom tbody tr {
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.table-custom tbody tr:hover {
+    transform: scale(1.01);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    z-index: 10;
+    position: relative;
+}
+
+.table-custom td {
+    border: none;
+    vertical-align: middle;
+    padding: 1rem;
+}
+
+.table-custom td:first-child { border-radius: 8px 0 0 8px; }
+.table-custom td:last-child { border-radius: 0 8px 8px 0; }
+
+/* --- FORM ELEMENTS --- */
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    padding: 0.6rem 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 0 4px rgba(79, 172, 254, 0.1);
+}
+
+/* --- BUTTONS --- */
+.btn-modern {
+    border-radius: 50px; /* Pill shape */
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s;
+}
+
+.btn-primary-modern {
+    background: #0d6efd;
+    border: none;
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+}
+
+.btn-primary-modern:hover {
+    background: #0b5ed7;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.4);
+}
